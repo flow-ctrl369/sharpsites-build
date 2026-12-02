@@ -9,21 +9,8 @@ export const metadata: Metadata = {
   openGraph: { type: 'website', locale: 'en_NZ', siteName: 'Sharpsites', title: 'Sharpsites | Websites that make your business stand out', description: 'Thoughtful website design and development for New Zealand businesses.' },
   generator: 'Sharpsites',
   icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
+    icon: '/ss-logo.png',
+    apple: '/ss-logo.png',
   },
 }
 
