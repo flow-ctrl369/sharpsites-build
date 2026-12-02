@@ -1,0 +1,3 @@
+import type {MetadataRoute} from 'next'
+import {services,projects} from '@/components/site/content'
+export default function sitemap():MetadataRoute.Sitemap{const base=process.env.NEXT_PUBLIC_SITE_URL||'https://sharpsites.co.nz';const fixed=['','services','about','contact','get-a-quote','privacy-policy','work'].map(path=>({url:`${base}/${path}`.replace(/\/$/,'')||base,lastModified:new Date(),changeFrequency:'monthly' as const,priority:path===''?.9:.7}));return [...fixed,...services.map(s=>({url:`${base}/services/${s.slug}`,lastModified:new Date(),changeFrequency:'monthly' as const,priority:.75})),...projects.map(p=>({url:`${base}/work/${p.slug}`,lastModified:new Date(),changeFrequency:'monthly' as const,priority:.65}))]}
