@@ -15,7 +15,7 @@ export function SiteHeader() {
 }
 
 export function SiteFooter() {
-  const contactEmail=process.env.CONTACT_EMAIL
+  const contactEmail='info@sharpsites.co.nz'
   return <footer className="site-footer"><div className="footer-top"><div className="footer-brand"><Link href="/" className="brand brand-light"><span className="brand-mark">S<span>.</span></span><span>sharpsites</span></Link><p>Professional websites.<br/>Built for business.</p><span className="footer-location">Auckland, New Zealand · Working nationwide</span></div><div className="footer-col"><span className="footer-label">Explore</span><Link href="/services">Services</Link><Link href="/work">Our work</Link><Link href="/about">About us</Link><Link href="/contact">Contact</Link></div><div className="footer-col"><span className="footer-label">What we do</span>{serviceLinks.map(([name,href])=><Link key={href} href={href}>{name}</Link>)}</div><div className="footer-contact"><span className="footer-label">Have a project in mind?</span><p>Tell us a little about it.<br/>We&apos;ll take it from there.</p>{contactEmail&&<a className="footer-email" href={`mailto:${contactEmail}`}>{contactEmail}</a>}<Link href="/get-a-quote" className="footer-cta">Start a project <MoveUpRight size={16}/></Link></div></div><div className="footer-bottom"><span>© 2026 Sharpsites. All rights reserved.</span><div><Link href="/privacy-policy">Privacy policy</Link><span>Independent studio · Aotearoa New Zealand</span></div></div></footer>
 }
 

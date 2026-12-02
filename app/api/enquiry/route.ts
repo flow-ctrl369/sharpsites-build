@@ -14,7 +14,7 @@ export async function POST(request:Request){
   const services=Array.isArray(data.services)?data.services.filter((item):item is string=>typeof item==='string'&&allowedServices.has(item)).slice(0,7):[]
   if(!business||!contact||!industry||description.length<8||!timeframe||!emailPattern.test(email)||!services.length)return NextResponse.json({error:'Please check the required details and try again.'},{status:400})
   if(website&&!/^https?:\/\//i.test(website))return NextResponse.json({error:'Please enter a valid website URL beginning with https:// or http://.'},{status:400})
-  const apiKey=process.env.RESEND_API_KEY,recipient=process.env.CONTACT_EMAIL,domain=process.env.RESEND_EMAIL_DOMAIN
+  const apiKey=process.env.RESEND_API_KEY,recipient='info@sharpsites.co.nz',domain=process.env.RESEND_EMAIL_DOMAIN
   if(!apiKey||!recipient||!domain)return NextResponse.json({error:'Enquiry email is not configured yet. Please email the business directly or try again later.'},{status:503})
   const fromDomain=domain.replace(/^https?:\/\//,'').replace(/\/$/,'')
   const resend=new Resend(apiKey)
