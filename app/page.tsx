@@ -75,7 +75,7 @@ export default function HomePage() {
                     <div className="page-container two-col">
                         <div className="editorial-image">
                             <Image
-                                src="/studio-concept.png"
+                                src="/planning.png"
                                 alt="Sunlit architectural interior representing thoughtful, purposeful design"
                                 fill
                                 sizes="(max-width: 680px) 90vw, 45vw"

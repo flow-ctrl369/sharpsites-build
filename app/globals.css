@@ -742,12 +742,12 @@ a {
 .mock-studio .mock-content {
   background:
     linear-gradient(90deg, #f4f0e8f4, #f4f0e8a8 58%, #f4f0e822),
-    url("/studio-concept.png") center/cover;
+    url("/finflow-dash.png") center/cover;
 }
 .mock-retail .mock-content {
   background:
     linear-gradient(90deg, #f8f4ecf4, #f8f4ec99 58%, #f8f4ec22),
-    url("/retail-concept.png") center/cover;
+    url("/blindbasket-hero.png") center/cover;
 }
 .mock-kicker {
   font-size: 6px;
@@ -1180,7 +1180,7 @@ a {
   padding: 60px 0 100px;
 }
 .content-section {
-  padding: 82px 0;
+  padding: 82px 10px;
 }
 .content-section p {
   font-size: 13px;

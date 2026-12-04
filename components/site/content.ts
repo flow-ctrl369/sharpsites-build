@@ -40,7 +40,7 @@ export const services = [
       "Custom development that brings your design to life and gives your business a dependable place to grow.",
     description:
       "We build fast, responsive websites with carefully considered structure, accessible interactions and maintainable foundations. No unnecessary complexity—just the right tools for the job.",
-    image: "/trades-concept.png",
+    image: "/web-design.png",
     color: "charcoal",
     icon: "⌘",
     problem:
@@ -72,7 +72,7 @@ export const services = [
       "Make it easier for customers to discover your products, feel confident and complete their purchase.",
     description:
       "From a curated product catalogue to a smooth checkout journey, we design and build stores that feel like your brand and make the practical details of selling online easier.",
-    image: "/retail-concept.png",
+    image: "/e-commerce.png",
     color: "green",
     icon: "↗",
     problem:
@@ -104,7 +104,7 @@ export const services = [
       "Help people looking for what you offer find a useful, clear and trustworthy website.",
     description:
       "We bring the essentials together: technically sound pages, thoughtful information architecture and relevant content that answers real customer questions. Search visibility takes time, and we focus on durable fundamentals rather than promises.",
-    image: "/studio-concept.png",
+    image: "/seo-optimization.png",
     color: "violet",
     icon: "⌕",
     problem:
@@ -136,7 +136,7 @@ export const services = [
       "A website is a living part of your business. Keep it current, secure and working as expected.",
     description:
       "We can help with updates, routine checks and practical improvements after launch. Agree a level of support that fits your site and your team—without locking you into services you do not need.",
-    image: "/cafe-concept.png",
+    image: "/maintenance.png",
     color: "orange",
     icon: "↻",
     problem:
@@ -165,9 +165,9 @@ export const projects = [
   {
     slug: "abstra-art-gallery",
     number: "01",
-    name: "Abstra Gallery",
+    name: "Abstra Art Gallery - For Local NZ Artists",
     industry: "Creative Arts",
-    tagline: "Local Nz Art Gallery",
+    tagline: "High quality, local artwork",
     image: "/abstra-hero.png",
     theme: "Art Gallery",
     summary: "Online community for talented New Zealand artists",
@@ -185,46 +185,45 @@ export const projects = [
     number: "02",
     name: "Echo Base Survival Supplies",
     industry: "E-commerce",
-    tagline: "Good work. Done properly.",
+    tagline: "Hard work. Done properly.",
     image: "/echobase-hero.png",
     theme: "trades",
-    summary:
-      "A capable, trustworthy concept website for a residential plumbing and maintenance team.",
+    summary: "A much needed e-commerce service in modern times.",
     challenge:
-      "Help busy homeowners understand the service, feel confident about the people behind it and request a call without friction.",
+      "A clear, reassuring storefront concept for an emergency preparedness supplier serving households, preppers and businesses.",
     solution:
-      "Clear service categories, a strong local presence and direct calls to action make the next step obvious.",
+      "Plain-spoken guidance, kit-based navigation and a straightforward checkout keep the focus on practical, trustworthy products.",
     palette: ["#e8eef1", "#18354a", "#e1a94f"],
     services: ["Website design", "Website development", "SEO"],
     details:
-      "Northline uses a steady, practical visual language: strong contrast, straightforward service writing and a mobile layout built around quick contact.",
+      "Echobase connects product discovery to a calm, simple purchase flow. Buying guides and kit builders stay specific and useful, with no exaggerated claims about safety or performance.",
   },
   {
-    slug: "fieldwork-studio",
+    slug: "finflow",
     number: "03",
-    name: "Fieldwork Studio",
-    industry: "Professional services",
-    tagline: "Thoughtful places. Better futures.",
-    image: "/studio-concept.png",
+    name: "Finflow - Personal Finance Tracker",
+    industry: "Personal Finance tracker",
+    tagline: "Simplfied finance for complex individuals.",
+    image: "/finflow-payments.png",
     theme: "studio",
     summary:
-      "An understated digital home for an independent architecture and interiors consultancy.",
+      "A personal finance tracker for monitoring income, spending and progress towards financial goals.",
     challenge:
-      "Communicate a considered point of view without overwhelming the work itself or the people looking for a partner.",
+      "Present money data clearly and calmly, so the tool feels helpful and not overwhelming for the people using it every day.",
     solution:
-      "A quiet typographic system and carefully paced project storytelling frame the studio’s perspective.",
+      "A quiet typographic system and carefully paced screens let users estimate timelines for holiday savings and birthday gifts, with a countdown to each goal.",
     palette: ["#f4f0e8", "#394237", "#a7a187"],
     services: ["Website design", "Website development"],
     details:
-      "The concept makes the portfolio the main event. Spacious project pages create room for imagery and concise context, with a simple enquiry path for prospective collaborators.",
+      "FinFlow keeps users' own numbers at the centre. Compact, easy-to-scan views give just enough context to show a lot of information in a small space, including on smaller screens.",
   },
   {
-    slug: "good-kind",
+    slug: "blind-basket",
     number: "04",
-    name: "Good Kind",
-    industry: "E-commerce",
-    tagline: "Everyday care, with a lighter touch.",
-    image: "/retail-concept.png",
+    name: "Blind Basket Cafe",
+    industry: "Hospitality",
+    tagline: "Great coffee, Amazing food to leave a memory worth savouring.",
+    image: "/blindbasket-hero.png",
     theme: "retail",
     summary:
       "A clean, modern storefront concept for a New Zealand-made skincare label.",

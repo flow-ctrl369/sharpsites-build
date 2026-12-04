@@ -41,9 +41,7 @@ export function HeroCarousel() {
       aria-label="Featured website concepts"
       aria-roledescription="carousel"
     >
-      <div className="hero-stamp">
-        <b>SHARP / 01</b>DESIGNED WITH INTENT
-      </div>
+
       <div className="hero-poster">
         {slides.map((slide, index) => (
           <Image
